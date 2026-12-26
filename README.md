@@ -1,11 +1,11 @@
 <div align="center">
-<img src="assets/banner.svg" width="100%" alt="Monika Senthilkumar — Aspiring Cloud and DevOps Engineer" />
+<img src="banner.svg" width="100%" alt="Monika Senthilkumar — Aspiring Cloud and DevOps Engineer" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-D4AF37?style=for-the-badge)](https://www.linkedin.com/in/monika-senthilkumar-086523326/) [![LeetCode](https://img.shields.io/badge/LeetCode-Practice-D4AF37?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/lgCdUTH2AJ/)
 </div>
 
 ## ◈ About Me
-<img align="right" width="220" src="assets/avatar.png" alt="Developer illustration" />
+<img align="right" width="220" src="avatar.png" alt="Developer illustration" />
 
 ```console
 monika@cloud:~$ whoami
@@ -26,7 +26,7 @@ AWS | Linux | Docker | Python
 <br clear="all" />
 
 ## ◈ Cloud Engineering Focus
-<img src="assets/cloud.svg" width="100%" alt="Conceptual cloud engineering workflow" />
+<img src="cloud.svg" width="100%" alt="Conceptual cloud engineering workflow" />
 
 ## ◈ Technology Stack
 ![Skills](https://skillicons.dev/icons?i=aws,py,git,github,vscode&theme=dark) ![SQL](https://img.shields.io/badge/SQL-D4AF37?style=for-the-badge)
