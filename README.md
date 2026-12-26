@@ -1,71 +1,73 @@
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:92FE9D&height=250&section=header&text=Monika%20Senthilkumar&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Cloud%20Engineer%20|%20AI%20Engineer%20|%20AWS%20Enthusiast&descAlignY=58"/>
-</p>
-# 👩 About Me
+<div align="center">
+<img src="assets/banner.svg" width="100%" alt="Monika Senthilkumar — Aspiring Cloud and DevOps Engineer" />
 
-- 🎓 AIML Undergraduate at Bannari Amman Institute of Technology
-- ☁️ Aspiring Cloud Engineer
-- 🤖 AI & Machine Learning Enthusiast
-- 🚀 Building Serverless AI Applications on AWS
-- 🌱 Currently learning AWS • Docker • Kubernetes 
-- 💡 Passionate about solving real-world problems using AI
-- 🎯 Goal: Become a Cloud + AI Engineer
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-D4AF37?style=for-the-badge)](https://www.linkedin.com/in/monika-senthilkumar-086523326/) [![LeetCode](https://img.shields.io/badge/LeetCode-Practice-D4AF37?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/lgCdUTH2AJ/)
+</div>
 
-## 🚀 Tech Stack
+## ◈ About Me
+<img align="right" width="220" src="assets/avatar.png" alt="Developer illustration" />
 
-<p>
+```console
+monika@cloud:~$ whoami
+Monika Senthilkumar
 
-<img src="https://skillicons.dev/icons?i=python"/>
+monika@cloud:~$ cat profile.txt
+B.Tech AIML | BIT | 2028
+Aspiring Cloud & DevOps Engineer
 
-<img src="https://skillicons.dev/icons?i=aws"/>
+monika@cloud:~$ current_focus
+AWS | Linux | Docker | Python
+```
 
-<img src="https://skillicons.dev/icons?i=tensorflow"/>
+- Cloud Computing Enthusiast
+- Hackathon Participant & Finalist
+- Problem Solving & DSA
 
-<img src="https://skillicons.dev/icons?i=git"/>
+<br clear="all" />
 
-<img src="https://skillicons.dev/icons?i=github"/>
+## ◈ Cloud Engineering Focus
+<img src="assets/cloud.svg" width="100%" alt="Conceptual cloud engineering workflow" />
 
-<img src="https://skillicons.dev/icons?i=vscode"/>
+## ◈ Technology Stack
+![Skills](https://skillicons.dev/icons?i=aws,py,git,github,vscode&theme=dark) ![SQL](https://img.shields.io/badge/SQL-D4AF37?style=for-the-badge)
 
-<img src="https://skillicons.dev/icons?i=docker"/>
+## ◈ GitHub Analytics
+<div align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Monika280803&amp;show_icons=true&amp;bg_color=0b0b0b&amp;title_color=d4af37&amp;text_color=eeeeee&amp;icon_color=f5d77b&amp;border_color=80632d" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Monika280803&amp;layout=compact&amp;bg_color=0b0b0b&amp;title_color=d4af37&amp;text_color=eeeeee&amp;border_color=80632d" alt="Top languages" />
+<img width="80%" src="https://streak-stats.demolab.com/?user=Monika280803&amp;theme=dark&amp;background=0b0b0b&amp;ring=d4af37&amp;fire=f5d77b&amp;currStreakLabel=d4af37" alt="Contribution streak" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Monika280803&amp;bg_color=0b0b0b&amp;color=d4af37&amp;line=d4af37&amp;point=ffffff&amp;area=true" alt="Activity graph" />
+</div>
 
-<img src="https://skillicons.dev/icons?i=linux"/>
+## ◈ 3D Contribution City
+<!-- CITY:START -->
+The contribution visualization will appear after the first successful workflow run.
+<!-- CITY:END -->
 
-</p>
-## 👀 Profile Views
+## ◈ Featured Projects
+| Project | Focus |
+|---|---|
+| CloudOps Sentinel | Cloud operations |
+| Monika-Cloud-portfolio | Personal cloud portfolio |
+| AI-Image Recognition on AWS | Cloud-based image recognition |
 
-![](https://komarev.com/ghpvc/?username=Monika280803&label=Profile+Views&color=blue&style=flat)
-## ⭐ Featured Projects
+[Explore repositories](https://github.com/Monika280803?tab=repositories)
 
-🚀 AI Image Recognition using AWS
+## ◈ Latest Updated Projects
+<!-- PROJECTS:START -->
+Automatically populated by GitHub Actions.
+<!-- PROJECTS:END -->
 
-🤖 Machine Learning Projects
+## ◈ Training & Credentials
+![AWS Training](https://img.shields.io/badge/AWS_Training-Completed-D4AF37?style=for-the-badge&logo=amazonwebservices)
 
-☁️ AWS Cloud Projects
-# 📫 Connect With Me
+**AWS Cloud Practitioner Essentials** — AWS Training and Certification completion certificate.
 
-<p align="center">
+## ◈ Currently Learning
+![AWS](https://img.shields.io/badge/AWS_Cloud_Practitioner-Learning-D4AF37) ![Linux](https://img.shields.io/badge/Linux-Learning-D4AF37) ![Docker](https://img.shields.io/badge/Docker-Learning-D4AF37) ![Python](https://img.shields.io/badge/Python-Learning-D4AF37)
 
-<a href="https://www.linkedin.com/in/monika-senthilkumar-086523326/">
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=linkedin"/>
+**Build · Automate · Deploy · Scale**
 
-</a>
-
-<a href="mailto:smonikasenthilkumar28@gmail.com">
-
-<img src="https://img.icons8.com/color/48/gmail.png"/>
-
-</a>
-
-</p>
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Monika280803/Monika280803/output/github-contribution-grid-snake.svg" alt="Snake animation" />
-</p>
-<p align="center">
-
-<h2>"The best way to predict the future is to build it."</h2>
-
-</p>
+</div>
