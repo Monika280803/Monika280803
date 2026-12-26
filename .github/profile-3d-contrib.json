@@ -1,0 +1,19 @@
+[
+  {
+    "type": "normal",
+    "fileName": "profile-night-view.svg",
+    "backgroundColor": "#080808",
+    "foregroundColor": "#F5D77B",
+    "strongColor": "#D4AF37",
+    "weakColor": "#8A6A23",
+    "radarColor": "#F5D77B",
+    "growingAnimation": true,
+    "contribColors": [
+      "#17140C",
+      "#59451A",
+      "#80632D",
+      "#B8860B",
+      "#F5D77B"
+    ]
+  }
+]

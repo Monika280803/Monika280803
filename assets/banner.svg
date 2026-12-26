@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">Monika Senthilkumar — Cloud and DevOps Engineer</title>
+  <desc id="desc">Cinematic gold cloud infrastructure, isometric servers, glowing network lines and animated data surrounding a cloud engineering portfolio.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F5D77B"/><stop offset=".48" stop-color="#D4AF37"/><stop offset="1" stop-color="#B8860B"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1c1a15"/><stop offset="1" stop-color="#0b0b0b"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#D4AF37" stop-opacity=".2"/><stop offset="1" stop-color="#D4AF37" stop-opacity="0"/></radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#D4AF37" stroke-opacity=".07" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="440" rx="28" fill="#080808"/>
+  <rect x="1" y="1" width="1198" height="438" rx="27" fill="url(#grid)" stroke="#80632d" stroke-opacity=".75"/>
+  <ellipse cx="850" cy="225" rx="350" ry="230" fill="url(#halo)"/>
+  <path d="M35 337H450L510 277H665M765 277H875L935 217H1165M38 114H405L470 179H615" fill="none" stroke="#80632d" stroke-opacity=".54" stroke-width="2"/>
+  <path d="M30 374H250L315 309H484M814 353H962L1012 303H1165" fill="none" stroke="#D4AF37" stroke-opacity=".22" stroke-width="1.5"/>
+  <g fill="#F5D77B" filter="url(#glow)">
+    <circle r="3.5"><animateMotion dur="5s" repeatCount="indefinite" path="M35 337H450L510 277H665"/></circle>
+    <circle r="3"><animateMotion dur="6s" repeatCount="indefinite" path="M1165 217H935L875 277H765"/></circle>
+    <circle r="2.5"><animateMotion dur="5.8s" repeatCount="indefinite" path="M38 114H405L470 179H615"/></circle>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="66" y="78" fill="#D4AF37" font-size="13" font-weight="700" letter-spacing="4">CLOUD ENGINEERING PORTFOLIO</text>
+    <path d="M66 98H340" stroke="url(#gold)" stroke-width="2"/>
+    <text x="64" y="169" fill="#F5D77B" font-size="47" font-weight="700" letter-spacing="-1">Monika</text>
+    <text x="64" y="220" fill="#FFFFFF" font-size="47" font-weight="700" letter-spacing="-1">Senthilkumar</text>
+    <text x="67" y="259" fill="#e6e2d7" font-size="20">Aspiring Cloud &amp; DevOps Engineer</text>
+    <text x="67" y="302" fill="#D4AF37" font-size="14" font-weight="700" letter-spacing="2.5">BUILD. AUTOMATE. DEPLOY. SCALE.</text>
+    <text x="67" y="382" fill="#aaa28f" font-size="12" letter-spacing="1.6">HYBRID CLOUD  /  AUTOMATION  /  ENGINEERING</text>
+  </g>
+  <g transform="translate(757 52)" stroke-linejoin="round">
+    <path d="M95 110H292Q332 110 332 75Q332 43 298 43Q286 8 249 8Q211 8 194 38Q176 29 156 38Q138 47 137 69Q102 71 95 91Z" fill="#141414" stroke="url(#gold)" stroke-width="3" filter="url(#glow)"/>
+    <path d="M171 73Q188 62 207 76Q222 48 252 52Q269 53 280 70" fill="none" stroke="#F5D77B" stroke-width="2" opacity=".8"/>
+    <text x="214" y="96" fill="#F5D77B" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" letter-spacing="2">HYBRID CLOUD</text>
+    <g transform="translate(47 188)">
+      <path d="M0 40 92 0 183 40 92 83Z" fill="#201b0d" stroke="#D4AF37" stroke-width="2"/>
+      <path d="M0 40 92 83V180L0 136Z" fill="#14120b" stroke="#B8860B" stroke-width="2"/>
+      <path d="M183 40 92 83V180L183 136Z" fill="#242016" stroke="#D4AF37" stroke-width="2"/>
+      <path d="M15 51 92 87V104L15 68ZM15 78 92 114V131L15 95ZM15 105 92 141V158L15 122Z" fill="#080808" stroke="#80632d"/>
+      <path d="M26 58 31 60M26 85 31 87M26 112 31 114" stroke="#F5D77B" stroke-width="4" stroke-linecap="round"/>
+      <path d="M104 91 169 59V75L104 107ZM104 118 169 86V102L104 134ZM104 145 169 113V129L104 161Z" fill="#12110d" stroke="#80632d"/>
+      <path d="M151 67 157 64M151 94 157 91M151 121 157 118" stroke="#F5D77B" stroke-width="4" stroke-linecap="round"/>
+      <path d="M92 0V-34M183 40 218 24M0 40-32 23" stroke="#D4AF37" stroke-width="2"/>
+      <circle cx="92" cy="-34" r="4" fill="#F5D77B"/><circle cx="218" cy="24" r="4" fill="#F5D77B"/><circle cx="-32" cy="23" r="4" fill="#F5D77B"/>
+      <circle r="3" fill="#F5D77B"><animateMotion dur="3.5s" repeatCount="indefinite" path="M-32 23 0 40 92 83 183 40 218 24"/></circle>
+    </g>
+    <g transform="translate(313 196)">
+      <path d="M0 27 59 0 117 27 59 54Z" fill="#1b180e" stroke="#D4AF37" stroke-width="2"/>
+      <path d="M0 27 59 54V119L0 91Z" fill="#11100b" stroke="#B8860B" stroke-width="2"/>
+      <path d="M117 27 59 54V119L117 91Z" fill="#211d12" stroke="#D4AF37" stroke-width="2"/>
+      <path d="M12 39 58 60V72L12 50ZM12 64 58 85V97L12 75Z" fill="#080808" stroke="#80632d"/>
+      <circle cx="24" cy="47" r="3" fill="#F5D77B"/><circle cx="24" cy="72" r="3" fill="#F5D77B"/>
+    </g>
+    <circle cx="54" cy="301" r="2" fill="#F5D77B"><animate attributeName="opacity" values=".2;1;.2" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="407" cy="302" r="2.5" fill="#F5D77B"><animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Monika Senthilkumar · Cloud Engineering Portfolio</title>
+  <style>
+    :root { color-scheme: dark; --bg: #080808; --card: #141414; --gold: #D4AF37; --champagne: #F5D77B; --text: #f4f1e8; --muted: #aaa28f; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 system-ui, sans-serif; }
+    main { width: min(1120px, 100% - 32px); margin: 0 auto; padding: 28px 0 64px; }
+    header, section { margin: 0 0 34px; }
+    header { text-align: center; }
+    header img, section > img { display: block; width: 100%; height: auto; }
+    h1, h2, h3 { color: var(--champagne); line-height: 1.25; }
+    h1 { margin: 20px 0 4px; font-size: clamp(1.8rem, 5vw, 2.8rem); }
+    h2 { padding-bottom: 10px; border-bottom: 1px solid #80632d; font-size: 1.45rem; }
+    h3 { margin-bottom: 8px; font-size: 1.15rem; }
+    p, li { color: var(--muted); }
+    a { color: var(--champagne); }
+    .links { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .links a { border: 1px solid var(--gold); border-radius: 999px; padding: 6px 16px; text-decoration: none; }
+    .about { display: grid; grid-template-columns: minmax(110px, 145px) minmax(0, 1fr); gap: 20px; align-items: start; }
+    .about img { width: 100%; height: auto; border: 1px solid var(--gold); border-radius: 16px; }
+    .project { margin: 22px 0 36px; }
+    .project img { display: block; width: 100%; height: auto; }
+    .note { padding: 14px 18px; border-left: 3px solid var(--gold); background: var(--card); }
+    footer { text-align: center; color: var(--gold); padding: 20px 0; }
+    @media (max-width: 640px) { main { width: min(100% - 20px, 1120px); padding-top: 10px; } .about { grid-template-columns: 1fr; } .about img:first-child { width: 120px; justify-self: center; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="assets/banner.svg" alt="Cinematic gold cloud infrastructure and isometric servers around Monika Senthilkumar's engineering portfolio">
+    <h1>Monika Senthilkumar</h1>
+    <p>B.Tech AIML · Bannari Amman Institute of Technology · 2028</p>
+    <nav class="links" aria-label="Professional links">
+      <a href="https://www.linkedin.com/in/monika-senthilkumar-086523326/">LinkedIn</a>
+      <a href="https://leetcode.com/u/lgCdUTH2AJ/">LeetCode</a>
+    </nav>
+  </header>
+  <section>
+    <h2>About</h2>
+    <div class="about"><img src="assets/developer-portrait.png" alt="Portrait of Monika Senthilkumar"><img src="assets/terminal.svg" alt="Terminal profile with education, career goal, learning focus and engineering highlights"></div>
+  </section>
+  <section><h2>Technology dashboard</h2><img src="assets/tech-stack.svg" alt="Current skills and technologies being learned"></section>
+  <section><h2>Cloud engineering architecture</h2><p class="note">Conceptual architecture, not a deployed production system.</p><img src="assets/cloud-infrastructure.svg" alt="Animated isometric cloud engineering concept"></section>
+  <section>
+    <h2>Featured projects</h2>
+    <article class="project"><h3>CloudOps Sentinel</h3><a href="https://github.com/Monika280803/cloudops-sentinel"><img src="assets/projects/cloudops-sentinel.svg" alt="CloudOps Sentinel project card"></a><p>AWS infrastructure management and incident tracking. Verified technologies: Python, Flask, Boto3 and CloudWatch.</p></article>
+    <article class="project"><h3>Monika-Cloud-portfolio</h3><a href="https://github.com/Monika280803/monika-cloud-portfolio"><img src="assets/projects/monika-cloud-portfolio.svg" alt="Monika Cloud portfolio project card"></a><p>Personal portfolio showcasing AWS Cloud, AI/ML projects, technical skills and a learning journey. Repository language: CSS.</p></article>
+    <article class="project"><h3>AI-Image-Recognition-on-AWS</h3><a href="https://github.com/Monika280803/AI-Image-Recognition-on-AWS"><img src="assets/projects/ai-image-recognition-aws.svg" alt="AI Image Recognition on AWS project card"></a><p>Serverless AI image recognition using AWS S3, Lambda, API Gateway, Rekognition and Streamlit.</p></article>
+  </section>
+  <section>
+    <h2>Live GitHub analytics</h2>
+    <p class="note">Statistics and the 365-day activity graph are generated from GitHub data by the daily profile workflow. They appear after the first successful run; no placeholder numbers are shown.</p>
+    <h2>3D contribution city</h2>
+    <p class="note">The black-and-gold isometric city is generated from actual contribution data after the first successful workflow run.</p>
+  </section>
+  <section><h2>Latest public repositories</h2><ul>
+    <li><a href="https://github.com/Monika280803/ISL-Connect-AI">ISL-Connect-AI</a> — Indian Sign Language recognition using LSTM, TensorFlow, MediaPipe, OpenCV, React and FastAPI.</li>
+    <li><a href="https://github.com/Monika280803/cloudops-sentinel">cloudops-sentinel</a> — AWS infrastructure management and incident tracking with Python, Flask, Boto3 and CloudWatch.</li>
+    <li><a href="https://github.com/Monika280803/AdaptiveIQ-AI-Powered-Adaptive-Examination-System">AdaptiveIQ</a> — Adaptive examination system using IRT and Gemini AI.</li>
+    <li><a href="https://github.com/Monika280803/monika-cloud-portfolio">monika-cloud-portfolio</a> — Cloud and AI/ML portfolio.</li>
+    <li><a href="https://github.com/Monika280803/mooc-course-exam-registrar">mooc-course-exam-registrar</a> — AI-assisted MOOC course and exam registrar.</li>
+  </ul></section>
+  <section><h2>Training &amp; certification</h2><img src="assets/credentials/aws-cloud-practitioner-essentials.svg" alt="AWS Cloud Practitioner Essentials training completion certificate, not an AWS certification exam credential"></section>
+  <footer>Build. Automate. Deploy. Scale.</footer>
+</main>
+</body>
+</html>

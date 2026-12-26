@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="440" viewBox="0 0 1120 440" role="img" aria-labelledby="title desc">
+  <title id="title">Monika's terminal profile</title>
+  <desc id="desc">A gold-framed terminal with identity, education, career goal, current learning, engineering interests and professional highlights.</desc>
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F5D77B"/><stop offset=".5" stop-color="#D4AF37"/><stop offset="1" stop-color="#80632d"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect x="16" y="18" width="1088" height="414" rx="22" fill="#D4AF37" opacity=".11" filter="url(#shadow)"/>
+  <rect x="8" y="8" width="1104" height="424" rx="20" fill="#080808" stroke="url(#edge)" stroke-width="2"/>
+  <path d="M9 65H1111" stroke="#80632d"/>
+  <circle cx="39" cy="37" r="6" fill="#F5D77B"/><circle cx="61" cy="37" r="6" fill="#D4AF37"/><circle cx="83" cy="37" r="6" fill="#80632d"/>
+  <text x="560" y="42" fill="#aaa28f" font-family="monospace" font-size="13" text-anchor="middle">monika@cloud-engineering: ~</text>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="17">
+    <text x="44" y="104" fill="#F5D77B">$ whoami</text>
+    <text x="44" y="132" fill="#FFFFFF">Monika Senthilkumar</text>
+    <text x="44" y="172" fill="#F5D77B">$ cat education.txt</text>
+    <text x="44" y="200" fill="#FFFFFF">B.Tech AIML · Bannari Amman Institute of Technology · 2028</text>
+    <text x="44" y="240" fill="#F5D77B">$ career_goal</text>
+    <text x="44" y="268" fill="#FFFFFF">Aspiring Cloud &amp; DevOps Engineer</text>
+    <text x="44" y="308" fill="#F5D77B">$ learning --now</text>
+    <text x="44" y="336" fill="#FFFFFF">AWS Cloud Practitioner · Linux · Docker · Python</text>
+    <text x="44" y="376" fill="#F5D77B">$ interests</text>
+    <text x="44" y="404" fill="#FFFFFF">Cloud computing · Hackathons · Problem solving &amp; DSA</text>
+  </g>
+  <path d="M719 86V402" stroke="#80632d" stroke-dasharray="4 7"/>
+  <g font-family="Arial, sans-serif">
+    <text x="757" y="108" fill="#D4AF37" font-size="12" font-weight="700" letter-spacing="2">ENGINEERING HIGHLIGHTS</text>
+    <rect x="756" y="128" width="314" height="68" rx="12" fill="#141414" stroke="#80632d"/>
+    <circle cx="781" cy="162" r="7" fill="#D4AF37"/><path d="M777 162 780 165 786 158" fill="none" stroke="#080808" stroke-width="2"/>
+    <text x="802" y="158" fill="#F5D77B" font-size="15" font-weight="700">Cloud computing</text><text x="802" y="179" fill="#aaa28f" font-size="12">Enthusiast</text>
+    <rect x="756" y="211" width="314" height="68" rx="12" fill="#141414" stroke="#80632d"/>
+    <circle cx="781" cy="245" r="7" fill="#D4AF37"/><path d="M777 245 780 248 786 241" fill="none" stroke="#080808" stroke-width="2"/>
+    <text x="802" y="241" fill="#F5D77B" font-size="15" font-weight="700">Hackathons</text><text x="802" y="262" fill="#aaa28f" font-size="12">Participant &amp; finalist</text>
+    <rect x="756" y="294" width="314" height="68" rx="12" fill="#141414" stroke="#80632d"/>
+    <circle cx="781" cy="328" r="7" fill="#D4AF37"/><path d="M777 328 780 331 786 324" fill="none" stroke="#080808" stroke-width="2"/>
+    <text x="802" y="324" fill="#F5D77B" font-size="15" font-weight="700">Problem solving</text><text x="802" y="345" fill="#aaa28f" font-size="12">Data structures &amp; algorithms</text>
+    <text x="757" y="398" fill="#80632d" font-family="monospace" font-size="12">status: learning · building · growing</text>
+  </g>
+</svg>
