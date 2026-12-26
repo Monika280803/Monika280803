@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">Conceptual cloud engineering architecture</title>
+  <desc id="desc">An animated isometric gold cloud infrastructure concept showing source control, CI/CD, network, containers, cloud servers, database and monitoring, not a deployed production system.</desc>
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#262116"/><stop offset="1" stop-color="#14120c"/></linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#18160f"/><stop offset="1" stop-color="#0b0b0b"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#80632d"/><stop offset=".5" stop-color="#F5D77B"/><stop offset="1" stop-color="#D4AF37"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#D4AF37" stroke-opacity=".05"/></pattern>
+  </defs>
+  <rect width="1200" height="600" rx="24" fill="#080808"/><rect x="1" y="1" width="1198" height="598" rx="23" fill="url(#grid)" stroke="#80632d"/>
+  <text x="38" y="42" fill="#F5D77B" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">CLOUD SYSTEMS · CONCEPTUAL ARCHITECTURE</text>
+  <text x="1162" y="42" fill="#aaa28f" font-family="Arial,sans-serif" font-size="11" text-anchor="end">ILLUSTRATIVE · NOT A DEPLOYED SYSTEM</text>
+  <path d="M141 264H1057M321 264V330M553 264V330M811 264V330M1057 264V330M553 264V190" fill="none" stroke="#80632d" stroke-width="3"/>
+  <path d="M141 264H1057M321 264V330M553 264V330M811 264V330M1057 264V330" fill="none" stroke="url(#gold)" stroke-opacity=".5" stroke-width="1"/>
+  <g fill="#F5D77B" filter="url(#glow)">
+    <circle r="5"><animateMotion dur="4.8s" repeatCount="indefinite" path="M141 264H321V330"/></circle>
+    <circle r="5"><animateMotion dur="5.4s" repeatCount="indefinite" path="M141 264H553V330"/></circle>
+    <circle r="5"><animateMotion dur="4.2s" repeatCount="indefinite" path="M141 264H811V330"/></circle>
+    <circle r="5"><animateMotion dur="6s" repeatCount="indefinite" path="M141 264H1057V330"/></circle>
+    <circle r="4"><animateMotion dur="3.6s" repeatCount="indefinite" path="M553 264V190"/></circle>
+  </g>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <g transform="translate(53 154)">
+      <path d="M0 44 87 0 174 44 87 88Z" fill="url(#top)" stroke="#D4AF37" stroke-width="2"/><path d="M0 44 87 88V164L0 120Z" fill="#11100b" stroke="#B8860B" stroke-width="2"/><path d="M174 44 87 88V164L174 120Z" fill="#211d12" stroke="#D4AF37" stroke-width="2"/>
+      <circle cx="86" cy="43" r="21" fill="#141414" stroke="#F5D77B" stroke-width="2"/><path d="M86 25V60M69 34 103 53M103 34 69 53" stroke="#F5D77B" stroke-width="3" stroke-linecap="round"/>
+      <text x="87" y="202" fill="#F5D77B" font-size="14" font-weight="700">SOURCE</text><text x="87" y="221" fill="#aaa28f" font-size="12">GitHub</text>
+    </g>
+    <g transform="translate(235 154)">
+      <path d="M0 44 87 0 174 44 87 88Z" fill="url(#top)" stroke="#D4AF37" stroke-width="2"/><path d="M0 44 87 88V164L0 120Z" fill="#11100b" stroke="#B8860B" stroke-width="2"/><path d="M174 44 87 88V164L174 120Z" fill="#211d12" stroke="#D4AF37" stroke-width="2"/>
+      <path d="M49 44 70 24 90 43 105 29 129 54 107 70 87 52 68 69Z" fill="none" stroke="#F5D77B" stroke-width="4" stroke-linejoin="round"/><circle cx="70" cy="24" r="4" fill="#D4AF37"/><circle cx="129" cy="54" r="4" fill="#D4AF37"/>
+      <text x="87" y="202" fill="#F5D77B" font-size="14" font-weight="700">CI / CD</text><text x="87" y="221" fill="#aaa28f" font-size="12">Build · test · deploy</text>
+    </g>
+    <g transform="translate(466 93)">
+      <path d="M2 49H202Q230 49 230 25Q230 3 205 3Q196-21 169-21Q142-21 130 0Q112-8 97 0Q83 7 82 22Q57 18 47 36H20Q2 36 2 49Z" fill="#141414" stroke="url(#gold)" stroke-width="3" filter="url(#glow)"/>
+      <text x="116" y="30" fill="#F5D77B" font-size="13" font-weight="700" letter-spacing="2">CLOUD NETWORK</text>
+      <circle r="4" fill="#F5D77B"><animateMotion dur="3.4s" repeatCount="indefinite" path="M36 40H91Q109 40 109 27H186"/></circle>
+    </g>
+    <g transform="translate(466 322)">
+      <path d="M0 39 87 0 174 39 87 78Z" fill="url(#top)" stroke="#D4AF37" stroke-width="2"/><path d="M0 39 87 78V152L0 113Z" fill="#11100b" stroke="#B8860B" stroke-width="2"/><path d="M174 39 87 78V152L174 113Z" fill="#211d12" stroke="#D4AF37" stroke-width="2"/>
+      <path d="M51 43 87 26 123 43 87 61Z" fill="#15130d" stroke="#F5D77B" stroke-width="2"/><path d="M57 55V76L87 92V70M117 55V76L87 92" fill="#141414" stroke="#D4AF37" stroke-width="2"/>
+      <text x="87" y="190" fill="#F5D77B" font-size="14" font-weight="700">CONTAINERS</text><text x="87" y="209" fill="#aaa28f" font-size="12">Isolated workloads</text>
+    </g>
+    <g transform="translate(724 322)">
+      <path d="M0 39 87 0 174 39 87 78Z" fill="url(#top)" stroke="#D4AF37" stroke-width="2"/><path d="M0 39 87 78V152L0 113Z" fill="#11100b" stroke="#B8860B" stroke-width="2"/><path d="M174 39 87 78V152L174 113Z" fill="#211d12" stroke="#D4AF37" stroke-width="2"/>
+      <path d="M50 30H118V87H50Z" fill="#0c0c0b" stroke="#F5D77B" stroke-width="2"/><path d="M50 44H118M50 58H118M50 72H118" stroke="#80632d" stroke-width="2"/><circle cx="61" cy="37" r="2" fill="#F5D77B"/><circle cx="61" cy="51" r="2" fill="#F5D77B"/><circle cx="61" cy="65" r="2" fill="#F5D77B"/>
+      <text x="87" y="190" fill="#F5D77B" font-size="14" font-weight="700">COMPUTE</text><text x="87" y="209" fill="#aaa28f" font-size="12">Cloud servers</text>
+    </g>
+    <g transform="translate(970 322)">
+      <path d="M0 39 87 0 174 39 87 78Z" fill="url(#top)" stroke="#D4AF37" stroke-width="2"/><path d="M0 39 87 78V152L0 113Z" fill="#11100b" stroke="#B8860B" stroke-width="2"/><path d="M174 39 87 78V152L174 113Z" fill="#211d12" stroke="#D4AF37" stroke-width="2"/>
+      <ellipse cx="87" cy="41" rx="31" ry="12" fill="#141414" stroke="#F5D77B" stroke-width="2"/><path d="M56 41V81C56 88 70 94 87 94S118 88 118 81V41M56 60C56 67 70 73 87 73S118 67 118 60" fill="none" stroke="#D4AF37" stroke-width="2"/>
+      <text x="87" y="190" fill="#F5D77B" font-size="14" font-weight="700">DATABASE</text><text x="87" y="209" fill="#aaa28f" font-size="12">Persistent storage</text>
+    </g>
+  </g>
+  <g transform="translate(840 130)" font-family="Arial,sans-serif">
+    <rect width="253" height="96" rx="13" fill="#141414" stroke="#80632d"/>
+    <text x="20" y="26" fill="#F5D77B" font-size="12" font-weight="700" letter-spacing="1.5">OBSERVABILITY</text>
+    <path d="M20 70 55 56 88 64 124 40 159 51 198 31 230 38" fill="none" stroke="#D4AF37" stroke-width="2"/>
+    <path d="M20 70 55 56 88 64 124 40 159 51 198 31 230 38V82H20Z" fill="#D4AF37" opacity=".1"/>
+    <circle cx="124" cy="40" r="4" fill="#F5D77B"><animate attributeName="r" values="3;6;3" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="20" y="89" fill="#aaa28f" font-size="11">Metrics · logs · health</text>
+  </g>
+  <path d="M36 558H1164" stroke="#80632d"/>
+  <text x="36" y="582" fill="#aaa28f" font-family="Arial,sans-serif" font-size="11">BUILD  →  PACKAGE  →  CONNECT  →  OBSERVE</text>
+  <text x="1164" y="582" fill="#D4AF37" font-family="Arial,sans-serif" font-size="11" text-anchor="end">GOLD DATA FLOW · CONCEPTUAL ONLY</text>
+</svg>

@@ -1,73 +1,100 @@
 <div align="center">
-<img src="banner.svg" width="100%" alt="Monika Senthilkumar — Aspiring Cloud and DevOps Engineer" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-D4AF37?style=for-the-badge)](https://www.linkedin.com/in/monika-senthilkumar-086523326/) [![LeetCode](https://img.shields.io/badge/LeetCode-Practice-D4AF37?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/lgCdUTH2AJ/)
+<img src="assets/banner.svg" width="100%" alt="Cinematic gold cloud infrastructure and isometric servers surrounding Monika Senthilkumar's engineering portfolio" />
+
+**B.Tech AIML · Bannari Amman Institute of Technology · 2028**
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-D4AF37?style=for-the-badge&logo=linkedin&logoColor=080808)](https://www.linkedin.com/in/monika-senthilkumar-086523326/)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-Practice-D4AF37?style=for-the-badge&logo=leetcode&logoColor=080808)](https://leetcode.com/u/lgCdUTH2AJ/)
+
 </div>
 
-## ◈ About Me
-<img align="right" width="220" src="avatar.png" alt="Developer illustration" />
+## About
 
-```console
-monika@cloud:~$ whoami
-Monika Senthilkumar
+<table>
+<tr>
+<td width="24%" valign="top"><img src="assets/developer-portrait.png" width="100%" alt="Portrait of Monika Senthilkumar" /></td>
+<td width="76%"><img src="assets/terminal.svg" width="100%" alt="Terminal dashboard: Monika Senthilkumar, B.Tech AIML at Bannari Amman Institute of Technology, aspiring Cloud and DevOps Engineer, learning AWS Cloud Practitioner, Linux, Docker and Python; interested in cloud computing, hackathons and problem solving with DSA" /></td>
+</tr>
+</table>
 
-monika@cloud:~$ cat profile.txt
-B.Tech AIML | BIT | 2028
-Aspiring Cloud & DevOps Engineer
+## Technology dashboard
 
-monika@cloud:~$ current_focus
-AWS | Linux | Docker | Python
-```
+<img src="assets/tech-stack.svg" width="100%" alt="Technology dashboard separating current skills in AWS, Python, SQL, Git, GitHub and VS Code from current learning in AWS Cloud Practitioner, Linux, Docker and Python" />
 
-- Cloud Computing Enthusiast
-- Hackathon Participant & Finalist
-- Problem Solving & DSA
+## Cloud engineering architecture
 
-<br clear="all" />
+<p><em>Conceptual cloud engineering architecture — an illustrative design, not a deployed production system.</em></p>
 
-## ◈ Cloud Engineering Focus
-<img src="cloud.svg" width="100%" alt="Conceptual cloud engineering workflow" />
+<img src="assets/cloud-infrastructure.svg" width="100%" alt="Conceptual isometric cloud architecture connecting CI/CD, container workloads, cloud networking, compute servers, databases and monitoring with animated gold data flows" />
 
-## ◈ Technology Stack
-![Skills](https://skillicons.dev/icons?i=aws,py,git,github,vscode&theme=dark) ![SQL](https://img.shields.io/badge/SQL-D4AF37?style=for-the-badge)
+## Featured projects
 
-## ◈ GitHub Analytics
-<div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Monika280803&amp;show_icons=true&amp;bg_color=0b0b0b&amp;title_color=d4af37&amp;text_color=eeeeee&amp;icon_color=f5d77b&amp;border_color=80632d" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Monika280803&amp;layout=compact&amp;bg_color=0b0b0b&amp;title_color=d4af37&amp;text_color=eeeeee&amp;border_color=80632d" alt="Top languages" />
-<img width="80%" src="https://streak-stats.demolab.com/?user=Monika280803&amp;theme=dark&amp;background=0b0b0b&amp;ring=d4af37&amp;fire=f5d77b&amp;currStreakLabel=d4af37" alt="Contribution streak" />
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Monika280803&amp;bg_color=0b0b0b&amp;color=d4af37&amp;line=d4af37&amp;point=ffffff&amp;area=true" alt="Activity graph" />
-</div>
+### CloudOps Sentinel
 
-## ◈ 3D Contribution City
+[![CloudOps Sentinel project card](assets/projects/cloudops-sentinel.svg)](https://github.com/Monika280803/cloudops-sentinel)
+
+AWS infrastructure management and incident tracking platform. **Verified technologies:** Python, Flask, Boto3 and CloudWatch.
+
+[View repository](https://github.com/Monika280803/cloudops-sentinel)
+
+### Monika-Cloud-portfolio
+
+[![Monika Cloud portfolio project card](assets/projects/monika-cloud-portfolio.svg)](https://github.com/Monika280803/monika-cloud-portfolio)
+
+Personal portfolio showcasing AWS Cloud, AI/ML projects, technical skills and a learning journey. **Repository language:** CSS.
+
+[View repository](https://github.com/Monika280803/monika-cloud-portfolio)
+
+### AI-Image-Recognition-on-AWS
+
+[![AI Image Recognition on AWS project card](assets/projects/ai-image-recognition-aws.svg)](https://github.com/Monika280803/AI-Image-Recognition-on-AWS)
+
+Serverless AI image recognition. **Verified technologies:** AWS S3, Lambda, API Gateway, Rekognition and Streamlit.
+
+[View repository](https://github.com/Monika280803/AI-Image-Recognition-on-AWS)
+
+## GitHub analytics
+
+These panels are generated from GitHub data by the daily/manual profile workflow. They appear after its first successful run; no placeholder statistics are shown.
+
+<!-- STATS:START -->
+*Live statistics are generated automatically after the first successful profile refresh.*
+<!-- STATS:END -->
+
+<!-- ACTIVITY:START -->
+*The contribution activity graph is generated automatically after the first successful profile refresh.*
+<!-- ACTIVITY:END -->
+
+## 3D contribution city
+
+Generated from GitHub contribution data and refreshed daily. The metallic-gold city appears after the first successful profile workflow run.
+
 <!-- CITY:START -->
-The contribution visualization will appear after the first successful workflow run.
+*The 3D contribution city is generated automatically after the first successful profile refresh.*
 <!-- CITY:END -->
 
-## ◈ Featured Projects
-| Project | Focus |
-|---|---|
-| CloudOps Sentinel | Cloud operations |
-| Monika-Cloud-portfolio | Personal cloud portfolio |
-| AI-Image Recognition on AWS | Cloud-based image recognition |
+## Latest public repositories
 
-[Explore repositories](https://github.com/Monika280803?tab=repositories)
-
-## ◈ Latest Updated Projects
 <!-- PROJECTS:START -->
-Automatically populated by GitHub Actions.
+- [ISL-Connect-AI](https://github.com/Monika280803/ISL-Connect-AI) — An AI-powered real-time Indian Sign Language recognition system using LSTM, TensorFlow, MediaPipe, OpenCV, React and FastAPI, enabling gesture-to-text and speech conversion for accessible communication.
+- [cloudops-sentinel](https://github.com/Monika280803/cloudops-sentinel) — AWS Infrastructure Management & Incident Tracking Platform using Python, Flask, Boto3 and CloudWatch.
+- [AdaptiveIQ-AI-Powered-Adaptive-Examination-System](https://github.com/Monika280803/AdaptiveIQ-AI-Powered-Adaptive-Examination-System) — An AI-powered adaptive examination system using Item Response Theory (IRT), Gemini AI, and intelligent question selection.
+- [monika-cloud-portfolio](https://github.com/Monika280803/monika-cloud-portfolio) — My personal portfolio showcasing AWS Cloud, AI/ML projects, technical skills, and learning journey.
+- [mooc-course-exam-registrar](https://github.com/Monika280803/mooc-course-exam-registrar) — An AI-assisted MOOC course and exam registrar with a mock demo mode and official test scenarios.
 <!-- PROJECTS:END -->
 
-## ◈ Training & Credentials
-![AWS Training](https://img.shields.io/badge/AWS_Training-Completed-D4AF37?style=for-the-badge&logo=amazonwebservices)
+## Training & certification
 
-**AWS Cloud Practitioner Essentials** — AWS Training and Certification completion certificate.
+<img src="assets/credentials/aws-cloud-practitioner-essentials.svg" width="100%" alt="AWS Cloud Practitioner Essentials training completion certificate from AWS Training and Certification; this is a training certificate, not an AWS Certified Cloud Practitioner exam certification" />
 
-## ◈ Currently Learning
-![AWS](https://img.shields.io/badge/AWS_Cloud_Practitioner-Learning-D4AF37) ![Linux](https://img.shields.io/badge/Linux-Learning-D4AF37) ![Docker](https://img.shields.io/badge/Docker-Learning-D4AF37) ![Python](https://img.shields.io/badge/Python-Learning-D4AF37)
+## Connect
 
 <div align="center">
 
-**Build · Automate · Deploy · Scale**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-D4AF37?style=for-the-badge&logo=linkedin&logoColor=080808)](https://www.linkedin.com/in/monika-senthilkumar-086523326/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Practice-D4AF37?style=for-the-badge&logo=leetcode&logoColor=080808)](https://leetcode.com/u/lgCdUTH2AJ/)
+
+**Build. Automate. Deploy. Scale.**
 
 </div>
