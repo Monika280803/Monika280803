@@ -59,11 +59,11 @@ Serverless AI image recognition. **Verified technologies:** AWS S3, Lambda, API 
 These panels are generated from GitHub data by the daily/manual profile workflow. They appear after its first successful run; no placeholder statistics are shown.
 
 <!-- STATS:START -->
-*Live statistics are generated automatically after the first successful profile refresh.*
+![GitHub statistics: commits, stars, pull requests, issues, top languages and contribution streak](assets/generated/stats.svg)
 <!-- STATS:END -->
 
 <!-- ACTIVITY:START -->
-*The contribution activity graph is generated automatically after the first successful profile refresh.*
+![GitHub contribution activity graph for the last 365 days](assets/generated/activity-graph.svg)
 <!-- ACTIVITY:END -->
 
 ## 3D contribution city
@@ -71,17 +71,17 @@ These panels are generated from GitHub data by the daily/manual profile workflow
 Generated from GitHub contribution data and refreshed daily. The metallic-gold city appears after the first successful profile workflow run.
 
 <!-- CITY:START -->
-*The 3D contribution city is generated automatically after the first successful profile refresh.*
+![Isometric 3D contribution city rendered from Monika Senthilkumar's GitHub contribution data](assets/generated/contribution-city.svg)
 <!-- CITY:END -->
 
 ## Latest public repositories
 
 <!-- PROJECTS:START -->
-- [ISL-Connect-AI](https://github.com/Monika280803/ISL-Connect-AI) — An AI-powered real-time Indian Sign Language recognition system using LSTM, TensorFlow, MediaPipe, OpenCV, React and FastAPI, enabling gesture-to-text and speech conversion for accessible communication.
-- [cloudops-sentinel](https://github.com/Monika280803/cloudops-sentinel) — AWS Infrastructure Management & Incident Tracking Platform using Python, Flask, Boto3 and CloudWatch.
-- [AdaptiveIQ-AI-Powered-Adaptive-Examination-System](https://github.com/Monika280803/AdaptiveIQ-AI-Powered-Adaptive-Examination-System) — An AI-powered adaptive examination system using Item Response Theory (IRT), Gemini AI, and intelligent question selection.
-- [monika-cloud-portfolio](https://github.com/Monika280803/monika-cloud-portfolio) — My personal portfolio showcasing AWS Cloud, AI/ML projects, technical skills, and learning journey.
-- [mooc-course-exam-registrar](https://github.com/Monika280803/mooc-course-exam-registrar) — An AI-assisted MOOC course and exam registrar with a mock demo mode and official test scenarios.
+- [Monika280803](https://github.com/Monika280803/Monika280803) — Public repository
+- [ISL\-Connect\-AI](https://github.com/Monika280803/ISL-Connect-AI) — An AI\-powered real\-time Indian Sign Language recognition system using LSTM, TensorFlow, MediaPipe, OpenCV, React and FastAPI, enabling gesture\-to\-text and speech conversion for accessible communication.
+- [cloudops\-sentinel](https://github.com/Monika280803/cloudops-sentinel) — AWS Infrastructure Management &amp; Incident Tracking Platform using Python, Flask, Boto3 and CloudWatch.
+- [AdaptiveIQ\-AI\-Powered\-Adaptive\-Examination\-System](https://github.com/Monika280803/AdaptiveIQ-AI-Powered-Adaptive-Examination-System) — An AI\-powered adaptive examination system using Item Response Theory \(IRT\), Gemini AI, and intelligent question selection.
+- [monika\-cloud\-portfolio](https://github.com/Monika280803/monika-cloud-portfolio) — My personal portfolio showcasing AWS Cloud, AI/ML projects, technical skills, and learning journey.
 <!-- PROJECTS:END -->
 
 ## Training & certification
